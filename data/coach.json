@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T20:21:08",
+  "generated_at": "2026-12-03T23:32:11",
   "athletes": [
     {
       "id": "i445042",
@@ -42,14 +42,14 @@
       "health": {
         "wellness_date": "2026-12-03",
         "rhr": 40,
-        "rhr_7d_avg": 41.7,
-        "rhr_delta": -1.7,
+        "rhr_7d_avg": 41.6,
+        "rhr_delta": -1.6,
         "hrv_today": 83.0,
-        "hrv_7d_avg": 78,
+        "hrv_7d_avg": 79,
         "hrv_60d_baseline": 77.5,
-        "hrv_60d_sd": 11.2,
-        "hrv_60d_n": 47,
-        "hrv_trend": 9.3,
+        "hrv_60d_sd": 11.1,
+        "hrv_60d_n": 48,
+        "hrv_trend": 10.0,
         "hrv_sdnn_today": null,
         "hrv_sdnn_7d_avg": null,
         "hrv_sdnn_baseline": null,
@@ -864,13 +864,13 @@
         },
         {
           "date": "2026-12-04",
-          "rhr": 41,
-          "hrv": null,
+          "rhr": 40,
+          "hrv": 80.0,
           "hrv_sdnn": null,
-          "sleep_score": null,
-          "sleep_hrs": null,
+          "sleep_score": 89.0,
+          "sleep_hrs": 10.8,
           "spo2": null,
-          "steps": null,
+          "steps": 231,
           "vo2max": null,
           "ctl": 43.9,
           "atl": 59.7
@@ -973,10 +973,10 @@
         "rhr_delta": 0.4,
         "hrv_today": 27.0,
         "hrv_7d_avg": 24,
-        "hrv_60d_baseline": 28.9,
+        "hrv_60d_baseline": 28.8,
         "hrv_60d_sd": 8.6,
-        "hrv_60d_n": 60,
-        "hrv_trend": -2.3,
+        "hrv_60d_n": 61,
+        "hrv_trend": -4.0,
         "hrv_sdnn_today": null,
         "hrv_sdnn_7d_avg": null,
         "hrv_sdnn_baseline": null,
@@ -1792,18 +1792,32 @@
         {
           "date": "2026-12-04",
           "rhr": 68,
-          "hrv": null,
+          "hrv": 20.0,
           "hrv_sdnn": null,
-          "sleep_score": null,
-          "sleep_hrs": null,
+          "sleep_score": 55.0,
+          "sleep_hrs": 7.8,
           "spo2": null,
-          "steps": 52,
-          "vo2max": null,
-          "ctl": 43.4,
-          "atl": 40.1
+          "steps": 9488,
+          "vo2max": 45.0,
+          "ctl": 44.3,
+          "atl": 45.6
         }
       ],
       "recent_activities": [
+        {
+          "date": "2026-12-04",
+          "name": "Melbourne - Easy (~7km)",
+          "type": "Run",
+          "dist_km": 7.0,
+          "duration_s": 2932,
+          "pace": 6.57,
+          "avg_hr": 150,
+          "max_hr": 160,
+          "feel": 3,
+          "effort": null,
+          "ctl": 44.328964,
+          "atl": 45.561356
+        },
         {
           "date": "2026-12-03",
           "name": "Easy (~7km)",
@@ -1915,20 +1929,6 @@
           "effort": null,
           "ctl": 41.86273,
           "atl": 23.584482
-        },
-        {
-          "date": "2026-11-26",
-          "name": "Melbourne - Easy Test Run \u2014 25m",
-          "type": "Run",
-          "dist_km": 4.0,
-          "duration_s": 1599,
-          "pace": 6.37,
-          "avg_hr": 148,
-          "max_hr": 158,
-          "feel": 3,
-          "effort": null,
-          "ctl": 42.172657,
-          "atl": 22.752848
         }
       ],
       "upcoming": [
@@ -2855,13 +2855,55 @@
           "sleep_score": 58.0,
           "sleep_hrs": 8.0,
           "spo2": null,
-          "steps": 66,
-          "vo2max": null,
-          "ctl": 26.6,
-          "atl": 30.3
+          "steps": 10876,
+          "vo2max": 53.0,
+          "ctl": 27.1,
+          "atl": 33.3
         }
       ],
       "recent_activities": [
+        {
+          "date": "2026-12-04",
+          "name": "Gisborne Running",
+          "type": "Run",
+          "dist_km": 1.8,
+          "duration_s": 600,
+          "pace": 5.4,
+          "avg_hr": 141,
+          "max_hr": 147,
+          "feel": null,
+          "effort": null,
+          "ctl": 27.120232,
+          "atl": 33.346985
+        },
+        {
+          "date": "2026-12-04",
+          "name": "Gisborne - Hills 6x60s",
+          "type": "Run",
+          "dist_km": 2.5,
+          "duration_s": 723,
+          "pace": 4.45,
+          "avg_hr": 164,
+          "max_hr": 176,
+          "feel": 2,
+          "effort": null,
+          "ctl": 27.120232,
+          "atl": 33.346985
+        },
+        {
+          "date": "2026-12-04",
+          "name": "Gisborne - Warm Up 20m",
+          "type": "Run",
+          "dist_km": 4.0,
+          "duration_s": 1428,
+          "pace": 5.52,
+          "avg_hr": 142,
+          "max_hr": 175,
+          "feel": 3,
+          "effort": null,
+          "ctl": 27.120232,
+          "atl": 33.346985
+        },
         {
           "date": "2026-12-02",
           "name": "Melbourne Running",
@@ -2959,48 +3001,6 @@
           "effort": null,
           "ctl": 25.08583,
           "atl": 27.583036
-        },
-        {
-          "date": "2026-11-25",
-          "name": "Gisborne Running",
-          "type": "Run",
-          "dist_km": 8.1,
-          "duration_s": 2784,
-          "pace": 5.43,
-          "avg_hr": 139,
-          "max_hr": 152,
-          "feel": null,
-          "effort": null,
-          "ctl": 25.14953,
-          "atl": 28.379166
-        },
-        {
-          "date": "2026-11-22",
-          "name": "Gisborne Running",
-          "type": "Run",
-          "dist_km": 12.3,
-          "duration_s": 4500,
-          "pace": 6.04,
-          "avg_hr": 143,
-          "max_hr": 152,
-          "feel": null,
-          "effort": null,
-          "ctl": 26.051363,
-          "atl": 35.798477
-        },
-        {
-          "date": "2026-11-21",
-          "name": "Gisborne Running",
-          "type": "Run",
-          "dist_km": 8.1,
-          "duration_s": 2752,
-          "pace": 5.41,
-          "avg_hr": 149,
-          "max_hr": 174,
-          "feel": null,
-          "effort": null,
-          "ctl": 25.08879,
-          "atl": 31.16058
         }
       ],
       "upcoming": [
@@ -4849,7 +4849,7 @@
           "sleep_score": 86.0,
           "sleep_hrs": 8.3,
           "spo2": null,
-          "steps": 208,
+          "steps": 6487,
           "vo2max": null,
           "ctl": 49.5,
           "atl": 46.1
@@ -5081,24 +5081,24 @@
       "max_hr": 183,
       "health": {
         "wellness_date": "2026-12-03",
-        "rhr": null,
-        "rhr_7d_avg": 46.8,
-        "rhr_delta": null,
+        "rhr": 46,
+        "rhr_7d_avg": 46.7,
+        "rhr_delta": -0.7,
         "hrv_today": null,
         "hrv_7d_avg": null,
         "hrv_60d_baseline": null,
         "hrv_60d_sd": null,
         "hrv_60d_n": 0,
-        "hrv_trend": -5.7,
-        "hrv_sdnn_today": null,
-        "hrv_sdnn_7d_avg": 65.0,
-        "hrv_sdnn_baseline": 61.0,
+        "hrv_trend": 7.3,
+        "hrv_sdnn_today": 73.0,
+        "hrv_sdnn_7d_avg": 66.3,
+        "hrv_sdnn_baseline": 61.2,
         "sleep_score": null,
         "sleep_hrs": null,
         "vo2max": 59.3,
         "weight": null,
-        "spo2": null,
-        "steps": null
+        "spo2": 98.2,
+        "steps": 7085
       },
       "fitness": {
         "ctl": 33.4,
@@ -5891,13 +5891,13 @@
         },
         {
           "date": "2026-12-03",
-          "rhr": null,
+          "rhr": 46,
           "hrv": null,
-          "hrv_sdnn": null,
+          "hrv_sdnn": 73.0,
           "sleep_score": null,
           "sleep_hrs": null,
-          "spo2": null,
-          "steps": null,
+          "spo2": 98.2,
+          "steps": 7085,
           "vo2max": null,
           "ctl": 33.4,
           "atl": 35.5
@@ -6140,12 +6140,7 @@
           "distance_m": 8960.0
         }
       ],
-      "flags": [
-        {
-          "level": "red",
-          "text": "HRV dropping -5.7ms (3d trend)"
-        }
-      ]
+      "flags": []
     },
     {
       "id": "i622855",
@@ -8062,7 +8057,7 @@
           "sleep_score": 79.0,
           "sleep_hrs": 7.8,
           "spo2": null,
-          "steps": 66,
+          "steps": 7943,
           "vo2max": 58.0,
           "ctl": 41.0,
           "atl": 47.1
@@ -9146,7 +9141,7 @@
           "sleep_score": 75.0,
           "sleep_hrs": 6.2,
           "spo2": null,
-          "steps": 682,
+          "steps": 1119,
           "vo2max": null,
           "ctl": 40.7,
           "atl": 52.0
