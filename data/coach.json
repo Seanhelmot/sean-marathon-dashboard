@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T23:32:11",
+  "generated_at": "2026-12-04T12:47:27",
   "athletes": [
     {
       "id": "i445042",
@@ -11,23 +11,23 @@
         {
           "name": "Lakeside 10K",
           "date": "2026-07-26",
-          "days_away": -130,
-          "predicted_time": "45:21"
+          "days_away": -131,
+          "predicted_time": "44:40"
         },
         {
           "name": "Melbourne Marathon",
           "date": "2026-10-11",
-          "days_away": -53,
-          "predicted_time": "3:28:39"
+          "days_away": -54,
+          "predicted_time": "3:25:34"
         }
       ],
       "race_predictions": {
-        "5k": "21:45",
-        "10k": "45:21",
-        "half": "1:40:04",
-        "marathon": "3:28:39"
+        "5k": "21:25",
+        "10k": "44:40",
+        "half": "1:38:36",
+        "marathon": "3:25:34"
       },
-      "race_predictions_method": "threshold pace + VO2max, adjusted for fatigue",
+      "race_predictions_method": "threshold pace + VO2max",
       "training_philosophy": "HR-primary, pace secondary. Aerobic base first, sharpen closer to race. Easy runs and long runs Z1-Z2 HR. Quality 1-2x per week. Long run progressive HR blocks.",
       "typical_week": {
         "Mon": "Rest",
@@ -40,48 +40,35 @@
       },
       "max_hr": 177,
       "health": {
-        "wellness_date": "2026-12-03",
+        "wellness_date": "2026-12-04",
         "rhr": 40,
-        "rhr_7d_avg": 41.6,
-        "rhr_delta": -1.6,
-        "hrv_today": 83.0,
-        "hrv_7d_avg": 79,
-        "hrv_60d_baseline": 77.5,
-        "hrv_60d_sd": 11.1,
-        "hrv_60d_n": 48,
+        "rhr_7d_avg": 41.8,
+        "rhr_delta": -1.8,
+        "hrv_today": 80.0,
+        "hrv_7d_avg": 80,
+        "hrv_60d_baseline": 78.0,
+        "hrv_60d_sd": 10.6,
+        "hrv_60d_n": 47,
         "hrv_trend": 10.0,
         "hrv_sdnn_today": null,
         "hrv_sdnn_7d_avg": null,
         "hrv_sdnn_baseline": null,
-        "sleep_score": 83.0,
-        "sleep_hrs": 7.2,
+        "sleep_score": 89.0,
+        "sleep_hrs": 10.8,
         "vo2max": 48.0,
         "weight": null,
         "spo2": null,
-        "steps": 6457
+        "steps": 6884
       },
       "fitness": {
-        "ctl": 44.9,
-        "atl": 68.9,
-        "tsb": -24.0,
-        "ctl_trend": 6.1,
-        "atl_trend": 20.5,
-        "tsb_trend": -14.4
+        "ctl": 43.9,
+        "atl": 59.7,
+        "tsb": -15.9,
+        "ctl_trend": 6.0,
+        "atl_trend": 17.8,
+        "tsb_trend": -11.8
       },
       "wellness_60d": [
-        {
-          "date": "2026-10-04",
-          "rhr": 46,
-          "hrv": 53.0,
-          "hrv_sdnn": null,
-          "sleep_score": 53.0,
-          "sleep_hrs": 6.6,
-          "spo2": null,
-          "steps": 7376,
-          "vo2max": null,
-          "ctl": 46.5,
-          "atl": 74.4
-        },
         {
           "date": "2026-10-05",
           "rhr": 42,
@@ -870,22 +857,27 @@
           "sleep_score": 89.0,
           "sleep_hrs": 10.8,
           "spo2": null,
-          "steps": 231,
+          "steps": 6884,
           "vo2max": null,
           "ctl": 43.9,
           "atl": 59.7
+        },
+        {
+          "date": "2026-12-05",
+          "rhr": null,
+          "hrv": null,
+          "hrv_sdnn": null,
+          "sleep_score": null,
+          "sleep_hrs": null,
+          "spo2": null,
+          "steps": null,
+          "vo2max": null,
+          "ctl": 46.9,
+          "atl": 74.7
         }
       ],
       "recent_activities": [],
       "upcoming": [
-        {
-          "id": 158987165,
-          "date": "2026-12-03",
-          "name": "Thu - SKCC group, endurance only (60m)",
-          "description": "Aerobic and social. Only if scores 1/10 or less. Sit in, short turns (20-30s, 200w max), no chasing. Seated rises, cap 200w. Ride to and from the start is extra, easy. No deficit.\n\nGroup endurance\n- 60m 140-170w",
-          "type": "Ride",
-          "distance_m": 0.0
-        },
         {
           "id": 158987174,
           "date": "2026-12-05",
@@ -935,12 +927,7 @@
           "distance_m": 0.0
         }
       ],
-      "flags": [
-        {
-          "level": "amber",
-          "text": "High fatigue (TSB -24.0)"
-        }
-      ]
+      "flags": []
     },
     {
       "id": "i620475",
@@ -952,7 +939,7 @@
         {
           "name": "Gold Coast Marathon",
           "date": "2026-07-05",
-          "days_away": -151,
+          "days_away": -152,
           "predicted_time": "3:54:01"
         }
       ],
@@ -967,48 +954,35 @@
       "typical_week": {},
       "max_hr": 197,
       "health": {
-        "wellness_date": "2026-12-03",
+        "wellness_date": "2026-12-04",
         "rhr": 65,
-        "rhr_7d_avg": 64.6,
-        "rhr_delta": 0.4,
-        "hrv_today": 27.0,
+        "rhr_7d_avg": 65.0,
+        "rhr_delta": 0.0,
+        "hrv_today": 20.0,
         "hrv_7d_avg": 24,
-        "hrv_60d_baseline": 28.8,
+        "hrv_60d_baseline": 28.9,
         "hrv_60d_sd": 8.6,
-        "hrv_60d_n": 61,
+        "hrv_60d_n": 60,
         "hrv_trend": -4.0,
         "hrv_sdnn_today": null,
         "hrv_sdnn_7d_avg": null,
         "hrv_sdnn_baseline": null,
-        "sleep_score": 81.0,
-        "sleep_hrs": 8.9,
+        "sleep_score": 55.0,
+        "sleep_hrs": 7.8,
         "vo2max": 45.0,
         "weight": null,
         "spo2": null,
-        "steps": 12813
+        "steps": 12610
       },
       "fitness": {
-        "ctl": 43.8,
-        "atl": 42.1,
-        "tsb": 1.6,
-        "ctl_trend": 1.6,
-        "atl_trend": 19.4,
-        "tsb_trend": -17.8
+        "ctl": 43.7,
+        "atl": 42.0,
+        "tsb": 1.7,
+        "ctl_trend": 1.8,
+        "atl_trend": 18.4,
+        "tsb_trend": -16.6
       },
       "wellness_60d": [
-        {
-          "date": "2026-10-04",
-          "rhr": 61,
-          "hrv": 22.0,
-          "hrv_sdnn": null,
-          "sleep_score": 65.0,
-          "sleep_hrs": 5.8,
-          "spo2": null,
-          "steps": 42167,
-          "vo2max": 48.0,
-          "ctl": 54.6,
-          "atl": 81.6
-        },
         {
           "date": "2026-10-05",
           "rhr": 60,
@@ -1791,22 +1765,35 @@
         },
         {
           "date": "2026-12-04",
-          "rhr": 68,
+          "rhr": 65,
           "hrv": 20.0,
           "hrv_sdnn": null,
           "sleep_score": 55.0,
           "sleep_hrs": 7.8,
           "spo2": null,
-          "steps": 9488,
+          "steps": 12610,
           "vo2max": 45.0,
-          "ctl": 44.3,
-          "atl": 45.6
+          "ctl": 43.7,
+          "atl": 42.0
+        },
+        {
+          "date": "2026-12-05",
+          "rhr": null,
+          "hrv": null,
+          "hrv_sdnn": null,
+          "sleep_score": null,
+          "sleep_hrs": null,
+          "spo2": null,
+          "steps": null,
+          "vo2max": null,
+          "ctl": 43.0,
+          "atl": 38.4
         }
       ],
       "recent_activities": [
         {
           "date": "2026-12-04",
-          "name": "Melbourne - Easy (~7km)",
+          "name": "Easy (~7km)",
           "type": "Run",
           "dist_km": 7.0,
           "duration_s": 2932,
@@ -1815,8 +1802,8 @@
           "max_hr": 160,
           "feel": 3,
           "effort": null,
-          "ctl": 44.328964,
-          "atl": 45.561356
+          "ctl": 43.6937,
+          "atl": 41.96706
         },
         {
           "date": "2026-12-03",
@@ -1933,14 +1920,6 @@
       ],
       "upcoming": [
         {
-          "id": 149841082,
-          "date": "2026-12-03",
-          "name": "Easy (~7km)",
-          "description": "- 7km Z1 HR\n\n\u00a9 Coach Helmot",
-          "type": "Run",
-          "distance_m": 7000.0
-        },
-        {
           "id": 149841083,
           "date": "2026-12-04",
           "name": "Easy (~7km)",
@@ -2003,6 +1982,30 @@
           "description": "- 7km Z1 HR\n\n\u00a9 Coach Helmot",
           "type": "Run",
           "distance_m": 7000.0
+        },
+        {
+          "id": 149841092,
+          "date": "2026-12-11",
+          "name": "Warm Up (~3km)",
+          "description": "Warm Up\nPress lap when ready\n- 3km Z1 HR\n\nDrills\n3 x Knee High, 3 x Bum Kick, 10 x Leg Swings each direction\n\n4x\n- 80mtr\n- 80mtr walk\n\n\u00a9 Coach Helmot",
+          "type": "Run",
+          "distance_m": 3640.0
+        },
+        {
+          "id": 149841093,
+          "date": "2026-12-11",
+          "name": "Hills \u2014 10\u00d760s",
+          "description": "Hills\n10x\n- 60s\n- 90s walk\n\n\u00a9 Coach Helmot",
+          "type": "Run",
+          "distance_m": 0.0
+        },
+        {
+          "id": 149841094,
+          "date": "2026-12-11",
+          "name": "Cool Down (~2km)",
+          "description": "Cool Down\nPress lap when ready\n- 2km Z1 HR\n\n\u00a9 Coach Helmot",
+          "type": "Run",
+          "distance_m": 2000.0
         }
       ],
       "flags": []
@@ -2025,48 +2028,35 @@
       "typical_week": {},
       "max_hr": 188,
       "health": {
-        "wellness_date": "2026-12-03",
-        "rhr": 51,
-        "rhr_7d_avg": 49.1,
-        "rhr_delta": 1.9,
-        "hrv_today": 68.0,
-        "hrv_7d_avg": 65,
-        "hrv_60d_baseline": 66.9,
-        "hrv_60d_sd": 10.8,
-        "hrv_60d_n": 62,
+        "wellness_date": "2026-12-04",
+        "rhr": 53,
+        "rhr_7d_avg": 49.5,
+        "rhr_delta": 3.5,
+        "hrv_today": 53.0,
+        "hrv_7d_avg": 66,
+        "hrv_60d_baseline": 67.0,
+        "hrv_60d_sd": 10.7,
+        "hrv_60d_n": 61,
         "hrv_trend": -3.0,
         "hrv_sdnn_today": null,
         "hrv_sdnn_7d_avg": null,
         "hrv_sdnn_baseline": null,
-        "sleep_score": 82.0,
-        "sleep_hrs": 9.2,
+        "sleep_score": 58.0,
+        "sleep_hrs": 8.0,
         "vo2max": 53.0,
         "weight": null,
         "spo2": null,
-        "steps": 8579
+        "steps": 15119
       },
       "fitness": {
-        "ctl": 26.6,
-        "atl": 31.3,
-        "tsb": -4.6,
-        "ctl_trend": 2.1,
-        "atl_trend": 6.6,
-        "tsb_trend": -4.6
+        "ctl": 27.1,
+        "atl": 33.3,
+        "tsb": -6.2,
+        "ctl_trend": 2.0,
+        "atl_trend": 5.8,
+        "tsb_trend": -3.7
       },
       "wellness_60d": [
-        {
-          "date": "2026-10-04",
-          "rhr": 50,
-          "hrv": 56.0,
-          "hrv_sdnn": null,
-          "sleep_score": 85.0,
-          "sleep_hrs": 9.1,
-          "spo2": null,
-          "steps": 14703,
-          "vo2max": 55.0,
-          "ctl": 33.3,
-          "atl": 18.1
-        },
         {
           "date": "2026-10-05",
           "rhr": 51,
@@ -2855,10 +2845,23 @@
           "sleep_score": 58.0,
           "sleep_hrs": 8.0,
           "spo2": null,
-          "steps": 10876,
+          "steps": 15119,
           "vo2max": 53.0,
           "ctl": 27.1,
           "atl": 33.3
+        },
+        {
+          "date": "2026-12-05",
+          "rhr": null,
+          "hrv": null,
+          "hrv_sdnn": null,
+          "sleep_score": null,
+          "sleep_hrs": null,
+          "spo2": null,
+          "steps": null,
+          "vo2max": null,
+          "ctl": 27.3,
+          "atl": 33.6
         }
       ],
       "recent_activities": [
@@ -3099,9 +3102,22 @@
           "description": "Cool Down\n\nPress lap when ready\n- 10m 70-77% HR\n-- Coach Helmot",
           "type": "Run",
           "distance_m": 0.0
+        },
+        {
+          "id": 161875241,
+          "date": "2026-12-11",
+          "name": "Easy 40m",
+          "description": "- 40m 70-77% HR\n-- Coach Helmot",
+          "type": "Run",
+          "distance_m": 0.0
         }
       ],
-      "flags": []
+      "flags": [
+        {
+          "level": "amber",
+          "text": "RHR +3.5bpm above 7d avg"
+        }
+      ]
     },
     {
       "id": "i619779",
@@ -3113,7 +3129,7 @@
         {
           "name": "Melbourne Marathon",
           "date": "2026-10-11",
-          "days_away": -53,
+          "days_away": -54,
           "predicted_time": "3:20:28"
         }
       ],
@@ -3128,48 +3144,35 @@
       "typical_week": {},
       "max_hr": 180,
       "health": {
-        "wellness_date": "2026-12-03",
-        "rhr": 41,
-        "rhr_7d_avg": 45.9,
-        "rhr_delta": -4.9,
-        "hrv_today": 31.0,
-        "hrv_7d_avg": 29,
+        "wellness_date": "2026-12-04",
+        "rhr": 40,
+        "rhr_7d_avg": 45.8,
+        "rhr_delta": -5.8,
+        "hrv_today": 44.0,
+        "hrv_7d_avg": 30,
         "hrv_60d_baseline": 33.0,
-        "hrv_60d_sd": 7.0,
-        "hrv_60d_n": 61,
+        "hrv_60d_sd": 7.1,
+        "hrv_60d_n": 60,
         "hrv_trend": 9.3,
         "hrv_sdnn_today": null,
         "hrv_sdnn_7d_avg": null,
         "hrv_sdnn_baseline": null,
-        "sleep_score": 26.0,
-        "sleep_hrs": 2.1,
+        "sleep_score": 75.0,
+        "sleep_hrs": 7.0,
         "vo2max": 54.0,
         "weight": null,
         "spo2": null,
-        "steps": 9103
+        "steps": 3389
       },
       "fitness": {
-        "ctl": 5.6,
-        "atl": 1.3,
+        "ctl": 5.5,
+        "atl": 1.1,
         "tsb": 4.4,
         "ctl_trend": -1.0,
-        "atl_trend": -2.2,
-        "tsb_trend": 1.2
+        "atl_trend": -1.9,
+        "tsb_trend": 0.9
       },
       "wellness_60d": [
-        {
-          "date": "2026-10-04",
-          "rhr": 43,
-          "hrv": 33.0,
-          "hrv_sdnn": null,
-          "sleep_score": 63.0,
-          "sleep_hrs": 5.4,
-          "spo2": null,
-          "steps": 12199,
-          "vo2max": null,
-          "ctl": 19.8,
-          "atl": 1.4
-        },
         {
           "date": "2026-10-05",
           "rhr": 44,
@@ -3958,10 +3961,23 @@
           "sleep_score": 75.0,
           "sleep_hrs": 7.0,
           "spo2": null,
-          "steps": 99,
+          "steps": 3389,
           "vo2max": null,
           "ctl": 5.5,
           "atl": 1.1
+        },
+        {
+          "date": "2026-12-05",
+          "rhr": null,
+          "hrv": null,
+          "hrv_sdnn": null,
+          "sleep_score": null,
+          "sleep_hrs": null,
+          "spo2": null,
+          "steps": null,
+          "vo2max": null,
+          "ctl": 5.4,
+          "atl": 1.0
         }
       ],
       "recent_activities": [
@@ -3984,7 +4000,7 @@
       "flags": [
         {
           "level": "amber",
-          "text": "No run in 10 days"
+          "text": "No run in 11 days"
         }
       ]
     },
@@ -3998,13 +4014,13 @@
         {
           "name": "Lakeside 10K",
           "date": "2026-07-26",
-          "days_away": -130,
+          "days_away": -131,
           "predicted_time": "43:04"
         },
         {
           "name": "Geelong Marathon",
           "date": "2026-09-27",
-          "days_away": -67,
+          "days_away": -68,
           "predicted_time": "3:18:09"
         }
       ],
@@ -4019,48 +4035,35 @@
       "typical_week": {},
       "max_hr": 170,
       "health": {
-        "wellness_date": "2026-12-03",
-        "rhr": 37,
-        "rhr_7d_avg": 37.4,
-        "rhr_delta": -0.4,
-        "hrv_today": 79.0,
-        "hrv_7d_avg": 77,
-        "hrv_60d_baseline": 68.7,
+        "wellness_date": "2026-12-04",
+        "rhr": 38,
+        "rhr_7d_avg": 37.2,
+        "rhr_delta": 0.8,
+        "hrv_today": 74.0,
+        "hrv_7d_avg": 78,
+        "hrv_60d_baseline": 68.8,
         "hrv_60d_sd": 7.7,
-        "hrv_60d_n": 62,
+        "hrv_60d_n": 61,
         "hrv_trend": -3.7,
         "hrv_sdnn_today": null,
         "hrv_sdnn_7d_avg": null,
         "hrv_sdnn_baseline": null,
-        "sleep_score": 89.0,
-        "sleep_hrs": 7.6,
+        "sleep_score": 86.0,
+        "sleep_hrs": 8.3,
         "vo2max": 59.0,
         "weight": null,
         "spo2": null,
-        "steps": 12732
+        "steps": 9827
       },
       "fitness": {
-        "ctl": 50.3,
-        "atl": 50.3,
-        "tsb": -0.1,
-        "ctl_trend": -0.7,
-        "atl_trend": -8.4,
-        "tsb_trend": 7.6
+        "ctl": 49.5,
+        "atl": 46.1,
+        "tsb": 3.4,
+        "ctl_trend": -1.4,
+        "atl_trend": -11.3,
+        "tsb_trend": 9.9
       },
       "wellness_60d": [
-        {
-          "date": "2026-10-04",
-          "rhr": 39,
-          "hrv": 63.0,
-          "hrv_sdnn": null,
-          "sleep_score": 86.0,
-          "sleep_hrs": 8.4,
-          "spo2": null,
-          "steps": 22903,
-          "vo2max": 58.0,
-          "ctl": 42.3,
-          "atl": 26.1
-        },
         {
           "date": "2026-10-05",
           "rhr": 39,
@@ -4849,10 +4852,23 @@
           "sleep_score": 86.0,
           "sleep_hrs": 8.3,
           "spo2": null,
-          "steps": 6487,
+          "steps": 9827,
           "vo2max": null,
           "ctl": 49.5,
           "atl": 46.1
+        },
+        {
+          "date": "2026-12-05",
+          "rhr": null,
+          "hrv": null,
+          "hrv_sdnn": null,
+          "sleep_score": null,
+          "sleep_hrs": null,
+          "spo2": null,
+          "steps": null,
+          "vo2max": null,
+          "ctl": 48.4,
+          "atl": 40.0
         }
       ],
       "recent_activities": [
@@ -4999,14 +5015,6 @@
       ],
       "upcoming": [
         {
-          "id": 149787258,
-          "date": "2026-12-03",
-          "name": "Easy + Strides 8km",
-          "description": "- 8km Z1 HR\n\nStrides\n\n6x\n- 80mtr\n- 80mtr Walk",
-          "type": "Run",
-          "distance_m": 8960.0
-        },
-        {
           "id": 149787259,
           "date": "2026-12-04",
           "name": "Easy + Strides 5km",
@@ -5045,6 +5053,38 @@
           "description": "- 10km Z1 HR\n\nStrides\n\n6x\n- 80mtr\n- 80mtr Walk",
           "type": "Run",
           "distance_m": 10960.0
+        },
+        {
+          "id": 149787270,
+          "date": "2026-12-11",
+          "name": "Warm Up 3km",
+          "description": "Warm Up\nPress lap when ready\n- 3km Z1 HR\n\nDrills & Strides\n3 x Knee High, 3 x Bum Kick, 10 x Leg Swings all directions, 20\" Plyo micro jumps on toes\n\n4x\n- 80mtr\n- 80mtr walk",
+          "type": "Run",
+          "distance_m": 3640.0
+        },
+        {
+          "id": 149787272,
+          "date": "2026-12-11",
+          "name": "Hills 6x60s + Descents 4x",
+          "description": "Main set\n\nOptions: Anderson St (Tan) | Yarra Boulevard | Fitzroy Gardens | Closer to home if viable\nTreadmill option: 5% incline for reps, recoveries at 1%\n\n6x\n- 60s\n- 2m jog down\n\nDescents outdoors only\n\n4x\n- 60s downhill\n- 2m jog up",
+          "type": "Run",
+          "distance_m": 0.0
+        },
+        {
+          "id": 149787274,
+          "date": "2026-12-11",
+          "name": "Cool Down 3km",
+          "description": "Cool Down\nPress lap when ready\n- 3km Z1 HR",
+          "type": "Run",
+          "distance_m": 3000.0
+        },
+        {
+          "id": 149787275,
+          "date": "2026-12-11",
+          "name": "Strength",
+          "description": "Strength",
+          "type": "WeightTraining",
+          "distance_m": 0.0
         }
       ],
       "flags": []
@@ -5059,13 +5099,13 @@
         {
           "name": "Lakeside 10K",
           "date": "2026-07-26",
-          "days_away": -130,
+          "days_away": -131,
           "predicted_time": "45:26"
         },
         {
           "name": "Melbourne Marathon",
           "date": "2026-10-11",
-          "days_away": -53,
+          "days_away": -54,
           "predicted_time": "3:29:03"
         }
       ],
@@ -5080,48 +5120,35 @@
       "typical_week": {},
       "max_hr": 183,
       "health": {
-        "wellness_date": "2026-12-03",
-        "rhr": 46,
-        "rhr_7d_avg": 46.7,
-        "rhr_delta": -0.7,
+        "wellness_date": "2026-12-04",
+        "rhr": null,
+        "rhr_7d_avg": 46.8,
+        "rhr_delta": null,
         "hrv_today": null,
         "hrv_7d_avg": null,
         "hrv_60d_baseline": null,
         "hrv_60d_sd": null,
         "hrv_60d_n": 0,
         "hrv_trend": 7.3,
-        "hrv_sdnn_today": 73.0,
-        "hrv_sdnn_7d_avg": 66.3,
+        "hrv_sdnn_today": null,
+        "hrv_sdnn_7d_avg": 67.6,
         "hrv_sdnn_baseline": 61.2,
         "sleep_score": null,
         "sleep_hrs": null,
         "vo2max": 59.3,
         "weight": null,
-        "spo2": 98.2,
-        "steps": 7085
+        "spo2": null,
+        "steps": null
       },
       "fitness": {
-        "ctl": 33.4,
-        "atl": 35.5,
-        "tsb": -2.1,
-        "ctl_trend": 0.5,
-        "atl_trend": 0.2,
-        "tsb_trend": 0.3
+        "ctl": 33.0,
+        "atl": 34.2,
+        "tsb": -1.1,
+        "ctl_trend": -0.0,
+        "atl_trend": -1.9,
+        "tsb_trend": 1.8
       },
       "wellness_60d": [
-        {
-          "date": "2026-10-04",
-          "rhr": null,
-          "hrv": null,
-          "hrv_sdnn": null,
-          "sleep_score": null,
-          "sleep_hrs": null,
-          "spo2": null,
-          "steps": null,
-          "vo2max": null,
-          "ctl": 43.5,
-          "atl": 35.1
-        },
         {
           "date": "2026-10-05",
           "rhr": null,
@@ -5886,8 +5913,8 @@
           "spo2": 98.7,
           "steps": 17983,
           "vo2max": 59.3,
-          "ctl": 33.8,
-          "atl": 38.0
+          "ctl": 33.0,
+          "atl": 33.8
         },
         {
           "date": "2026-12-03",
@@ -5899,8 +5926,8 @@
           "spo2": 98.2,
           "steps": 7085,
           "vo2max": null,
-          "ctl": 33.4,
-          "atl": 35.5
+          "ctl": 32.2,
+          "atl": 29.3
         },
         {
           "date": "2026-12-04",
@@ -5912,11 +5939,66 @@
           "spo2": null,
           "steps": null,
           "vo2max": null,
-          "ctl": 34.6,
-          "atl": 41.7
+          "ctl": 33.0,
+          "atl": 34.2
+        },
+        {
+          "date": "2026-12-05",
+          "rhr": null,
+          "hrv": null,
+          "hrv_sdnn": null,
+          "sleep_score": null,
+          "sleep_hrs": null,
+          "spo2": null,
+          "steps": null,
+          "vo2max": null,
+          "ctl": 32.3,
+          "atl": 29.6
         }
       ],
       "recent_activities": [
+        {
+          "date": "2026-12-04",
+          "name": "Run",
+          "type": "Run",
+          "dist_km": 1.6,
+          "duration_s": 540,
+          "pace": 5.35,
+          "avg_hr": 140,
+          "max_hr": 149,
+          "feel": 3,
+          "effort": null,
+          "ctl": 33.032913,
+          "atl": 34.155506
+        },
+        {
+          "date": "2026-12-04",
+          "name": "Run",
+          "type": "Run",
+          "dist_km": 8.8,
+          "duration_s": 2527,
+          "pace": 4.39,
+          "avg_hr": 148,
+          "max_hr": 164,
+          "feel": 3,
+          "effort": null,
+          "ctl": 33.032913,
+          "atl": 34.155506
+        },
+        {
+          "date": "2026-12-04",
+          "name": "Run",
+          "type": "Run",
+          "dist_km": 2.7,
+          "duration_s": 902,
+          "pace": 5.2,
+          "avg_hr": 119,
+          "max_hr": 132,
+          "feel": 3,
+          "effort": null,
+          "ctl": 33.032913,
+          "atl": 34.155506
+        },
         {
           "date": "2026-12-02",
           "name": "Run",
@@ -5928,8 +6010,8 @@
           "max_hr": 156,
           "feel": null,
           "effort": null,
-          "ctl": 33.768265,
-          "atl": 38.01934
+          "ctl": 33.015358,
+          "atl": 33.759434
         },
         {
           "date": "2026-11-29",
@@ -6014,59 +6096,9 @@
           "effort": null,
           "ctl": 33.070503,
           "atl": 36.020252
-        },
-        {
-          "date": "2026-11-26",
-          "name": "Run",
-          "type": "Run",
-          "dist_km": 8.0,
-          "duration_s": 2723,
-          "pace": 5.3,
-          "avg_hr": 134,
-          "max_hr": 143,
-          "feel": null,
-          "effort": null,
-          "ctl": 32.87944,
-          "atl": 35.255535
-        },
-        {
-          "date": "2026-11-25",
-          "name": "Run",
-          "type": "Run",
-          "dist_km": 9.6,
-          "duration_s": 3502,
-          "pace": 5.54,
-          "avg_hr": 130,
-          "max_hr": 157,
-          "feel": null,
-          "effort": null,
-          "ctl": 32.80425,
-          "atl": 35.141212
-        },
-        {
-          "date": "2026-11-24",
-          "name": "Run",
-          "type": "Run",
-          "dist_km": 2.8,
-          "duration_s": 896,
-          "pace": 5.14,
-          "avg_hr": 138,
-          "max_hr": 146,
-          "feel": 3,
-          "effort": null,
-          "ctl": 32.55858,
-          "atl": 33.93438
         }
       ],
       "upcoming": [
-        {
-          "id": 149833135,
-          "date": "2026-12-03",
-          "name": "Easy Run 6km",
-          "description": "- 6km Z1 HR\n\n-- Coach Helmot",
-          "type": "Run",
-          "distance_m": 6000.0
-        },
         {
           "id": 149833136,
           "date": "2026-12-04",
@@ -6138,6 +6170,14 @@
           "description": "Easy\n- 8km Z1 HR\n\nStrides\nFlat ground.\n6x\n- 80mtr\n- 80mtr walk\n\n-- Coach Helmot",
           "type": "Run",
           "distance_m": 8960.0
+        },
+        {
+          "id": 149833145,
+          "date": "2026-12-11",
+          "name": "Easy + Strides 6km",
+          "description": "Easy\n- 6km Z1 HR\n\nStrides\nFlat ground.\n6x\n- 80mtr\n- 80mtr walk\n\n-- Coach Helmot",
+          "type": "Run",
+          "distance_m": 6960.0
         }
       ],
       "flags": []
@@ -6160,7 +6200,7 @@
       "typical_week": {},
       "max_hr": null,
       "health": {
-        "wellness_date": "2026-12-03",
+        "wellness_date": "2026-12-04",
         "rhr": null,
         "rhr_7d_avg": null,
         "rhr_delta": null,
@@ -6178,30 +6218,17 @@
         "vo2max": null,
         "weight": null,
         "spo2": null,
-        "steps": null
+        "steps": 4922
       },
       "fitness": {
-        "ctl": 16.5,
-        "atl": 19.4,
-        "tsb": -2.9,
-        "ctl_trend": 0.0,
-        "atl_trend": -2.1,
-        "tsb_trend": 2.2
+        "ctl": 17.0,
+        "atl": 21.8,
+        "tsb": -4.8,
+        "ctl_trend": 0.9,
+        "atl_trend": 3.1,
+        "tsb_trend": -2.2
       },
       "wellness_60d": [
-        {
-          "date": "2026-10-04",
-          "rhr": null,
-          "hrv": null,
-          "hrv_sdnn": null,
-          "sleep_score": null,
-          "sleep_hrs": null,
-          "spo2": null,
-          "steps": 132,
-          "vo2max": null,
-          "ctl": 18.8,
-          "atl": 9.6
-        },
         {
           "date": "2026-10-05",
           "rhr": null,
@@ -6990,10 +7017,23 @@
           "sleep_score": null,
           "sleep_hrs": null,
           "spo2": null,
-          "steps": null,
+          "steps": 4922,
           "vo2max": null,
           "ctl": 17.0,
           "atl": 21.8
+        },
+        {
+          "date": "2026-12-05",
+          "rhr": null,
+          "hrv": null,
+          "hrv_sdnn": null,
+          "sleep_score": null,
+          "sleep_hrs": null,
+          "spo2": null,
+          "steps": null,
+          "vo2max": null,
+          "ctl": 16.6,
+          "atl": 18.9
         }
       ],
       "recent_activities": [
@@ -7186,6 +7226,14 @@
           "description": "Main Set\n\n4x\n- 5m 4:15-4:22/km Pace\n- 1m 4:50-5:05/km Pace\n\nCoach Helmot.",
           "type": "Run",
           "distance_m": 5450.2534
+        },
+        {
+          "id": 160892032,
+          "date": "2026-12-11",
+          "name": "Easy Run 6km",
+          "description": "- 6km Z1-Z2 Pace\n\nCoach Helmot.",
+          "type": "Run",
+          "distance_m": 6000.0
         }
       ],
       "flags": []
@@ -7195,80 +7243,67 @@
       "name": "ALa",
       "race": "Tokyo Marathon",
       "race_date": "2027-03-07",
-      "days_to_race": 94,
+      "days_to_race": 93,
       "races": [
         {
           "name": "Run Prix",
           "date": "2026-09-20",
-          "days_away": -74,
+          "days_away": -75,
           "predicted_time": null
         },
         {
           "name": "Auckland Half Marathon",
           "date": "2026-11-01",
-          "days_away": -32,
-          "predicted_time": "1:44:40"
+          "days_away": -33,
+          "predicted_time": "1:44:38"
         },
         {
           "name": "Tokyo Marathon",
           "date": "2027-03-07",
-          "days_away": 94,
-          "predicted_time": "3:38:15"
+          "days_away": 93,
+          "predicted_time": "3:38:10"
         }
       ],
       "race_predictions": {
-        "5k": "22:45",
-        "10k": "47:26",
-        "half": "1:44:40",
-        "marathon": "3:38:15"
+        "5k": "22:44",
+        "10k": "47:25",
+        "half": "1:44:38",
+        "marathon": "3:38:10"
       },
       "race_predictions_method": "threshold pace + VO2max",
       "training_philosophy": "",
       "typical_week": {},
       "max_hr": null,
       "health": {
-        "wellness_date": "2026-12-03",
+        "wellness_date": "2026-12-04",
         "rhr": 38,
-        "rhr_7d_avg": 37.9,
-        "rhr_delta": 0.1,
+        "rhr_7d_avg": 37.8,
+        "rhr_delta": 0.2,
         "hrv_today": 52.0,
         "hrv_7d_avg": 60,
         "hrv_60d_baseline": 60.8,
-        "hrv_60d_sd": 6.7,
-        "hrv_60d_n": 61,
+        "hrv_60d_sd": 6.8,
+        "hrv_60d_n": 60,
         "hrv_trend": -12.3,
         "hrv_sdnn_today": null,
         "hrv_sdnn_7d_avg": null,
         "hrv_sdnn_baseline": null,
-        "sleep_score": 78.0,
-        "sleep_hrs": 6.4,
-        "vo2max": 57.0,
+        "sleep_score": 79.0,
+        "sleep_hrs": 7.8,
+        "vo2max": 58.0,
         "weight": null,
         "spo2": null,
-        "steps": 16764
+        "steps": 20964
       },
       "fitness": {
-        "ctl": 41.4,
-        "atl": 50.4,
-        "tsb": -9.0,
-        "ctl_trend": 1.9,
-        "atl_trend": 5.2,
-        "tsb_trend": -3.2
+        "ctl": 41.0,
+        "atl": 47.1,
+        "tsb": -6.1,
+        "ctl_trend": 1.1,
+        "atl_trend": -0.1,
+        "tsb_trend": 1.2
       },
       "wellness_60d": [
-        {
-          "date": "2026-10-04",
-          "rhr": 37,
-          "hrv": 59.0,
-          "hrv_sdnn": null,
-          "sleep_score": 78.0,
-          "sleep_hrs": 6.1,
-          "spo2": null,
-          "steps": 35497,
-          "vo2max": 58.0,
-          "ctl": 41.0,
-          "atl": 46.6
-        },
         {
           "date": "2026-10-05",
           "rhr": 41,
@@ -8057,10 +8092,23 @@
           "sleep_score": 79.0,
           "sleep_hrs": 7.8,
           "spo2": null,
-          "steps": 7943,
+          "steps": 20964,
           "vo2max": 58.0,
           "ctl": 41.0,
           "atl": 47.1
+        },
+        {
+          "date": "2026-12-05",
+          "rhr": null,
+          "hrv": null,
+          "hrv_sdnn": null,
+          "sleep_score": null,
+          "sleep_hrs": null,
+          "spo2": null,
+          "steps": null,
+          "vo2max": null,
+          "ctl": 40.5,
+          "atl": 43.7
         }
       ],
       "recent_activities": [
@@ -8193,14 +8241,6 @@
       ],
       "upcoming": [
         {
-          "id": 149838624,
-          "date": "2026-12-03",
-          "name": "Easy (~7km)",
-          "description": "- 7km Z1 HR\n\nCoach Helmot",
-          "type": "Run",
-          "distance_m": 7000.0
-        },
-        {
           "id": 158150838,
           "date": "2026-12-04",
           "name": "Easy (~6km)",
@@ -8263,6 +8303,22 @@
           "description": "- 8km Z1 HR\n\nCoach Helmot",
           "type": "Run",
           "distance_m": 8000.0
+        },
+        {
+          "id": 149838638,
+          "date": "2026-12-11",
+          "name": "Easy (~7km)",
+          "description": "- 7km Z1 HR\n\nCoach Helmot",
+          "type": "Run",
+          "distance_m": 7000.0
+        },
+        {
+          "id": 157922537,
+          "date": "2026-12-11",
+          "name": "Hills \u2014 8\u00d760s",
+          "description": "Hills\n8x\n- 60s\n- 90s walk\n\nCoach Helmot",
+          "type": "Run",
+          "distance_m": 0.0
         }
       ],
       "flags": [
@@ -8282,13 +8338,13 @@
         {
           "name": "Lakeside 10K",
           "date": "2026-07-26",
-          "days_away": -130,
+          "days_away": -131,
           "predicted_time": "45:53"
         },
         {
           "name": "Sydney Marathon",
           "date": "2026-08-30",
-          "days_away": -95,
+          "days_away": -96,
           "predicted_time": "3:31:07"
         }
       ],
@@ -8311,10 +8367,10 @@
       },
       "max_hr": 160,
       "health": {
-        "wellness_date": "2026-12-03",
-        "rhr": 43,
-        "rhr_7d_avg": 43.1,
-        "rhr_delta": -0.1,
+        "wellness_date": "2026-12-04",
+        "rhr": 44,
+        "rhr_7d_avg": 43.3,
+        "rhr_delta": 0.7,
         "hrv_today": null,
         "hrv_7d_avg": null,
         "hrv_60d_baseline": null,
@@ -8324,35 +8380,22 @@
         "hrv_sdnn_today": null,
         "hrv_sdnn_7d_avg": null,
         "hrv_sdnn_baseline": null,
-        "sleep_score": 68.0,
+        "sleep_score": 75.0,
         "sleep_hrs": 6.2,
         "vo2max": 55.0,
         "weight": null,
         "spo2": null,
-        "steps": 15327
+        "steps": 18259
       },
       "fitness": {
-        "ctl": 39.4,
-        "atl": 44.9,
-        "tsb": -5.6,
-        "ctl_trend": 1.2,
-        "atl_trend": 7.2,
-        "tsb_trend": -6.0
+        "ctl": 41.0,
+        "atl": 53.6,
+        "tsb": -12.6,
+        "ctl_trend": 3.8,
+        "atl_trend": 20.8,
+        "tsb_trend": -17.1
       },
       "wellness_60d": [
-        {
-          "date": "2026-10-04",
-          "rhr": 47,
-          "hrv": null,
-          "hrv_sdnn": null,
-          "sleep_score": 83.0,
-          "sleep_hrs": 7.6,
-          "spo2": null,
-          "steps": 25402,
-          "vo2max": 55.0,
-          "ctl": 42.2,
-          "atl": 46.7
-        },
         {
           "date": "2026-10-05",
           "rhr": 44,
@@ -9141,13 +9184,68 @@
           "sleep_score": 75.0,
           "sleep_hrs": 6.2,
           "spo2": null,
-          "steps": 1119,
+          "steps": 18259,
+          "vo2max": 55.0,
+          "ctl": 41.0,
+          "atl": 53.6
+        },
+        {
+          "date": "2026-12-05",
+          "rhr": null,
+          "hrv": null,
+          "hrv_sdnn": null,
+          "sleep_score": null,
+          "sleep_hrs": null,
+          "spo2": null,
+          "steps": null,
           "vo2max": null,
-          "ctl": 40.7,
-          "atl": 52.0
+          "ctl": 40.5,
+          "atl": 49.1
         }
       ],
       "recent_activities": [
+        {
+          "date": "2026-12-04",
+          "name": "Melbourne - Cool Down 2km",
+          "type": "Run",
+          "dist_km": 2.0,
+          "duration_s": 747,
+          "pace": 6.13,
+          "avg_hr": 113,
+          "max_hr": 122,
+          "feel": 3,
+          "effort": null,
+          "ctl": 41.017162,
+          "atl": 53.584522
+        },
+        {
+          "date": "2026-12-04",
+          "name": "Melbourne - CV 8x400mtr",
+          "type": "Run",
+          "dist_km": 4.8,
+          "duration_s": 1356,
+          "pace": 4.41,
+          "avg_hr": 134,
+          "max_hr": 147,
+          "feel": 2,
+          "effort": null,
+          "ctl": 41.017162,
+          "atl": 53.584522
+        },
+        {
+          "date": "2026-12-04",
+          "name": "Melbourne - Warm Up 3km",
+          "type": "Run",
+          "dist_km": 4.2,
+          "duration_s": 1446,
+          "pace": 5.5600000000000005,
+          "avg_hr": 115,
+          "max_hr": 133,
+          "feel": 3,
+          "effort": null,
+          "ctl": 41.017162,
+          "atl": 53.584522
+        },
         {
           "date": "2026-12-03",
           "name": "Melbourne Running",
@@ -9217,53 +9315,9 @@
           "effort": null,
           "ctl": 39.45041,
           "atl": 47.57577
-        },
-        {
-          "date": "2026-11-29",
-          "name": "Melbourne - Long Run 26km",
-          "type": "Run",
-          "dist_km": 26.0,
-          "duration_s": 8728,
-          "pace": 5.36,
-          "avg_hr": 114,
-          "max_hr": 160,
-          "feel": 2,
-          "effort": null,
-          "ctl": 38.68478,
-          "atl": 42.157837
-        },
-        {
-          "date": "2026-11-28",
-          "name": "Melbourne - Easy 6km",
-          "type": "Run",
-          "dist_km": 7.9,
-          "duration_s": 2742,
-          "pace": 5.5,
-          "avg_hr": 113,
-          "max_hr": 125,
-          "feel": 3,
-          "effort": null,
-          "ctl": 37.0869,
-          "atl": 32.50748
         }
       ],
       "upcoming": [
-        {
-          "id": 150109257,
-          "date": "2026-12-03",
-          "name": "Easy 8km",
-          "description": "- 8km Z1 HR\n\n\u2014 Coach Helmot",
-          "type": "Run",
-          "distance_m": 8000.0
-        },
-        {
-          "id": 150110407,
-          "date": "2026-12-03",
-          "name": "MSR Mobility 2",
-          "description": "Overview\nFocuses on the calf-Achilles-foot complex and thoracic spine -- two areas runners consistently neglect until something goes wrong. Tight calves and stiff thoracic spine both reduce running economy and increase injury risk. The foot work with the spiky ball is particularly valuable if you carry any history of plantar fasciitis or Achilles tightness.\n\nWhen to do it\nDo this after an easy run during the week. Never skip this one if your calves or Achilles feel tight during a training block -- that tightness is the warning sign this session is designed to address.\n\n---\n\nCalf Roll -- 60s each leg  |  Foam roller\nSit on the floor with one calf resting on the roller. Lift yourself slightly on your hands so your weight presses into the roller. Roll slowly from ankle to just below the knee, rotating your leg slightly to cover the full calf.\n\nFoot Roll -- 60s each foot  |  Spiky ball\nStand with the spiky ball under the arch of one foot. Apply as much bodyweight as comfortable and roll slowly from heel to ball of foot, pausing on tender spots. Hold a wall for balance if needed.\n\nThoracic Roll -- 60s  |  Foam roller\nSit with the roller across your mid-back just below your shoulder blades. Support your head with hands behind your neck. Let your upper back extend gently over the roller and move it up a few centimetres at a time. Mid and upper back only -- not the lower back.\n\nCalf Stretch -- 2x45s each leg\nStand facing a wall with both hands on it. Step one foot back, keep that leg straight and press the heel firmly into the floor. Lean gently into the wall until you feel the stretch in the calf.\n\nSoleus Stretch -- 2x45s each leg\nSame position as the calf stretch but bend the back knee slightly while keeping the heel down. This targets the deeper calf muscle -- often tighter than the upper calf in runners and frequently missed.\n\nCoach Helmot",
-          "type": "Yoga",
-          "distance_m": 0.0
-        },
         {
           "id": 150109258,
           "date": "2026-12-04",
@@ -9359,6 +9413,14 @@
           "description": "Overview\nCovers what Strength A does not -- your core, upper back, and calves. These are the muscles that hold your posture together in the final kilometres when everything wants to collapse forward. The upper back work is especially important: strong rhomboids and mid-traps keep your arm drive efficient and your chest open when you are fatigued.\n\nWhen to do it\nDo this on an easy day between your two hardest sessions of the week. It is core and upper body dominant so it will not affect your legs, making it the most flexible of the four sessions to place.\n\n---\n\nSingle-Leg Calf Raise -- 3x15 each leg\nStand near a wall for balance. Lift one foot slightly off the ground and rise up slowly onto the toes of your standing foot. Lower with control -- do not drop. If this is easy, do it from the edge of a step for a greater range of motion.\n\nSide Plank -- 3x30s each side\nLie on your side and prop yourself up on your forearm, elbow directly under your shoulder. Stack your feet or stagger them for balance. Lift your hips so your body forms a straight line from head to feet. Hold. If too hard, drop your bottom knee to the floor.\n\nBand Pull-Apart -- 3x15\nHold the band at chest height with both hands, arms straight and shoulder-width apart. Pull the band apart by squeezing your shoulder blades together until your arms form a T shape. Hold for 1 second at the end, then return slowly. Keep your elbows straight throughout.\n\nBanded Row -- 3x12 each side\nAnchor the band around a door handle or post at waist height. Hold one end, step back until there is tension, and stand tall. Pull your elbow straight back, squeezing your shoulder blade at the end. Return slowly. Complete all reps on one side before switching.\n\nSuperman -- 3x10\nLie face down with arms extended overhead. Simultaneously lift your arms, chest, and legs off the floor, squeezing your glutes and lower back. Hold for 2 seconds at the top, then lower slowly. Keep the movement controlled -- this is not about height, it is about tension.\n\nCoach Helmot",
           "type": "WeightTraining",
           "distance_m": 0.0
+        },
+        {
+          "id": 150109279,
+          "date": "2026-12-11",
+          "name": "Easy + Strides 6km",
+          "description": "- 6km Z1 HR\n\nStrides\n6x\n- 100mtr\n- 100mtr walk\n\n\u2014 Coach Helmot",
+          "type": "Run",
+          "distance_m": 7200.0
         }
       ],
       "flags": []
@@ -9373,7 +9435,7 @@
         {
           "name": "Melbourne Marathon",
           "date": "2026-10-11",
-          "days_away": -53,
+          "days_away": -54,
           "predicted_time": "3:21:27"
         }
       ],
@@ -9388,10 +9450,10 @@
       "typical_week": {},
       "max_hr": null,
       "health": {
-        "wellness_date": "2026-12-03",
-        "rhr": 45,
-        "rhr_7d_avg": 48.3,
-        "rhr_delta": -3.3,
+        "wellness_date": "2026-12-04",
+        "rhr": 52,
+        "rhr_7d_avg": 48.8,
+        "rhr_delta": 3.2,
         "hrv_today": null,
         "hrv_7d_avg": null,
         "hrv_60d_baseline": null,
@@ -9406,30 +9468,17 @@
         "vo2max": 56.0,
         "weight": null,
         "spo2": null,
-        "steps": 18387
+        "steps": 13081
       },
       "fitness": {
-        "ctl": 40.2,
-        "atl": 46.7,
-        "tsb": -6.6,
-        "ctl_trend": 0.8,
-        "atl_trend": 1.7,
-        "tsb_trend": -1.0
+        "ctl": 40.5,
+        "atl": 47.7,
+        "tsb": -7.2,
+        "ctl_trend": 2.0,
+        "atl_trend": 8.7,
+        "tsb_trend": -6.7
       },
       "wellness_60d": [
-        {
-          "date": "2026-10-04",
-          "rhr": 50,
-          "hrv": null,
-          "hrv_sdnn": null,
-          "sleep_score": null,
-          "sleep_hrs": null,
-          "spo2": null,
-          "steps": 21965,
-          "vo2max": 56.0,
-          "ctl": 45.9,
-          "atl": 36.9
-        },
         {
           "date": "2026-10-05",
           "rhr": 48,
@@ -10212,6 +10261,19 @@
         },
         {
           "date": "2026-12-04",
+          "rhr": 52,
+          "hrv": null,
+          "hrv_sdnn": null,
+          "sleep_score": null,
+          "sleep_hrs": null,
+          "spo2": null,
+          "steps": 13081,
+          "vo2max": 56.0,
+          "ctl": 40.5,
+          "atl": 47.7
+        },
+        {
+          "date": "2026-12-05",
           "rhr": null,
           "hrv": null,
           "hrv_sdnn": null,
@@ -10220,11 +10282,25 @@
           "spo2": null,
           "steps": null,
           "vo2max": null,
-          "ctl": 40.7,
-          "atl": 49.0
+          "ctl": 42.1,
+          "atl": 55.9
         }
       ],
       "recent_activities": [
+        {
+          "date": "2026-12-04",
+          "name": "Safety Beach - Steady Run 14km HR",
+          "type": "Run",
+          "dist_km": 14.0,
+          "duration_s": 4194,
+          "pace": 5.0,
+          "avg_hr": 139,
+          "max_hr": 156,
+          "feel": 3,
+          "effort": null,
+          "ctl": 40.49061,
+          "atl": 47.68982
+        },
         {
           "date": "2026-12-03",
           "name": "Melbourne - Easy Run 10km",
@@ -10350,39 +10426,9 @@
           "effort": null,
           "ctl": 39.390915,
           "atl": 44.987503
-        },
-        {
-          "date": "2026-11-25",
-          "name": "Melbourne - Cool Down 3km",
-          "type": "Run",
-          "dist_km": 3.1,
-          "duration_s": 911,
-          "pace": 5.0,
-          "avg_hr": 136,
-          "max_hr": 141,
-          "feel": null,
-          "effort": null,
-          "ctl": 39.689476,
-          "atl": 47.749752
         }
       ],
       "upcoming": [
-        {
-          "id": 150095860,
-          "date": "2026-12-03",
-          "name": "Easy Run 10km",
-          "description": "Rolling route.\n- 10km Z1 HR\n\nCoach Helmot",
-          "type": "Run",
-          "distance_m": 10000.0
-        },
-        {
-          "id": 150096336,
-          "date": "2026-12-03",
-          "name": "MSR Strength 2",
-          "description": "Overview\nCovers what Strength A does not -- your core, upper back, and calves. These are the muscles that hold your posture together in the final kilometres when everything wants to collapse forward. The upper back work is especially important: strong rhomboids and mid-traps keep your arm drive efficient and your chest open when you are fatigued.\n\nWhen to do it\nDo this on an easy day between your two hardest sessions of the week. It is core and upper body dominant so it will not affect your legs, making it the most flexible of the four sessions to place.\n\n---\n\nSingle-Leg Calf Raise -- 3x15 each leg\nStand near a wall for balance. Lift one foot slightly off the ground and rise up slowly onto the toes of your standing foot. Lower with control -- do not drop. If this is easy, do it from the edge of a step for a greater range of motion.\n\nSide Plank -- 3x30s each side\nLie on your side and prop yourself up on your forearm, elbow directly under your shoulder. Stack your feet or stagger them for balance. Lift your hips so your body forms a straight line from head to feet. Hold. If too hard, drop your bottom knee to the floor.\n\nBand Pull-Apart -- 3x15\nHold the band at chest height with both hands, arms straight and shoulder-width apart. Pull the band apart by squeezing your shoulder blades together until your arms form a T shape. Hold for 1 second at the end, then return slowly. Keep your elbows straight throughout.\n\nBanded Row -- 3x12 each side\nAnchor the band around a door handle or post at waist height. Hold one end, step back until there is tension, and stand tall. Pull your elbow straight back, squeezing your shoulder blade at the end. Return slowly. Complete all reps on one side before switching.\n\nSuperman -- 3x10\nLie face down with arms extended overhead. Simultaneously lift your arms, chest, and legs off the floor, squeezing your glutes and lower back. Hold for 2 seconds at the top, then lower slowly. Keep the movement controlled -- this is not about height, it is about tension.\n\nCoach Helmot",
-          "type": "WeightTraining",
-          "distance_m": 0.0
-        },
         {
           "id": 150095862,
           "date": "2026-12-04",
@@ -10480,7 +10526,12 @@
           "distance_m": 0.0
         }
       ],
-      "flags": []
+      "flags": [
+        {
+          "level": "amber",
+          "text": "RHR +3.2bpm above 7d avg"
+        }
+      ]
     },
     {
       "id": "i624989",
@@ -10492,7 +10543,7 @@
         {
           "name": "Melbourne Marathon",
           "date": "2026-10-11",
-          "days_away": -53,
+          "days_away": -54,
           "predicted_time": "3:19:22"
         }
       ],
@@ -10507,7 +10558,7 @@
       "typical_week": {},
       "max_hr": null,
       "health": {
-        "wellness_date": "2026-12-03",
+        "wellness_date": "2026-12-04",
         "rhr": null,
         "rhr_7d_avg": null,
         "rhr_delta": null,
@@ -10528,27 +10579,14 @@
         "steps": null
       },
       "fitness": {
-        "ctl": 29.7,
-        "atl": 31.9,
-        "tsb": -2.2,
-        "ctl_trend": 1.3,
-        "atl_trend": 9.3,
-        "tsb_trend": -7.9
+        "ctl": 30.2,
+        "atl": 34.7,
+        "tsb": -4.5,
+        "ctl_trend": 1.9,
+        "atl_trend": 12.0,
+        "tsb_trend": -10.1
       },
       "wellness_60d": [
-        {
-          "date": "2026-10-04",
-          "rhr": null,
-          "hrv": null,
-          "hrv_sdnn": null,
-          "sleep_score": null,
-          "sleep_hrs": null,
-          "spo2": null,
-          "steps": null,
-          "vo2max": null,
-          "ctl": 41.9,
-          "atl": 35.2
-        },
         {
           "date": "2026-10-05",
           "rhr": null,
@@ -11326,8 +11364,8 @@
           "spo2": null,
           "steps": null,
           "vo2max": null,
-          "ctl": 29.7,
-          "atl": 31.9
+          "ctl": 29.0,
+          "atl": 28.0
         },
         {
           "date": "2026-12-04",
@@ -11339,11 +11377,38 @@
           "spo2": null,
           "steps": null,
           "vo2max": null,
-          "ctl": 30.7,
-          "atl": 37.1
+          "ctl": 30.2,
+          "atl": 34.7
+        },
+        {
+          "date": "2026-12-05",
+          "rhr": null,
+          "hrv": null,
+          "hrv_sdnn": null,
+          "sleep_score": null,
+          "sleep_hrs": null,
+          "spo2": null,
+          "steps": null,
+          "vo2max": null,
+          "ctl": 30.0,
+          "atl": 33.1
         }
       ],
       "recent_activities": [
+        {
+          "date": "2026-12-04",
+          "name": "Melbourne - Base",
+          "type": "Run",
+          "dist_km": 14.6,
+          "duration_s": 4504,
+          "pace": 5.09,
+          "avg_hr": 136,
+          "max_hr": 158,
+          "feel": 3,
+          "effort": null,
+          "ctl": 30.17574,
+          "atl": 34.694496
+        },
         {
           "date": "2026-12-02",
           "name": "Melbourne - Easy Run 8km",
@@ -11469,31 +11534,9 @@
           "effort": null,
           "ctl": 28.253283,
           "atl": 20.8955
-        },
-        {
-          "date": "2026-11-24",
-          "name": "Melbourne - Easy Run 6km",
-          "type": "Run",
-          "dist_km": 6.0,
-          "duration_s": 1862,
-          "pace": 5.12,
-          "avg_hr": 132,
-          "max_hr": 143,
-          "feel": 4,
-          "effort": null,
-          "ctl": 28.307575,
-          "atl": 20.111628
         }
       ],
       "upcoming": [
-        {
-          "id": 149826022,
-          "date": "2026-12-03",
-          "name": "Easy Run 10km",
-          "description": "- 10km Z1 HR\n\nCoach Helmot",
-          "type": "Run",
-          "distance_m": 10000.0
-        },
         {
           "id": 149826023,
           "date": "2026-12-04",
@@ -11573,6 +11616,30 @@
           "description": "- 10km Z1 HR\n\nCoach Helmot",
           "type": "Run",
           "distance_m": 10000.0
+        },
+        {
+          "id": 149826038,
+          "date": "2026-12-11",
+          "name": "Warm Up 3km",
+          "description": "Warm Up\nPress lap when ready\n- 3km Z1 HR\n\nDrills & Strides\n3 x Knee High, 3 x Bum Kick, 10 x Leg Swings all directions, 20\" Plyo micro jumps on toes\n\n4x\n- 80mtr\n- 80mtr walk\n\nCoach Helmot",
+          "type": "Run",
+          "distance_m": 3640.0
+        },
+        {
+          "id": 149826042,
+          "date": "2026-12-11",
+          "name": "Threshold 4x2km Pace",
+          "description": "Main Set\nFlat route.\n\n4x\n- 2km 4:18-4:24/km Pace\n- 3m 5:20-5:45/km Pace\n\nCoach Helmot",
+          "type": "Run",
+          "distance_m": 10168.479
+        },
+        {
+          "id": 149826044,
+          "date": "2026-12-11",
+          "name": "Cool Down 2km",
+          "description": "Cool Down\nPress lap when ready\n- 2km Z1 HR\n\nCoach Helmot",
+          "type": "Run",
+          "distance_m": 2000.0
         }
       ],
       "flags": []
@@ -11587,7 +11654,7 @@
         {
           "name": "Melbourne Marathon",
           "date": "2026-10-11",
-          "days_away": -53,
+          "days_away": -54,
           "predicted_time": "3:02:29"
         }
       ],
@@ -11602,7 +11669,7 @@
       "typical_week": {},
       "max_hr": 196,
       "health": {
-        "wellness_date": "2026-12-03",
+        "wellness_date": "2026-12-04",
         "rhr": null,
         "rhr_7d_avg": null,
         "rhr_delta": null,
@@ -11623,27 +11690,14 @@
         "steps": null
       },
       "fitness": {
-        "ctl": 13.6,
-        "atl": 9.5,
-        "tsb": 4.1,
+        "ctl": 13.2,
+        "atl": 8.2,
+        "tsb": 5.0,
         "ctl_trend": -0.4,
-        "atl_trend": 6.1,
-        "tsb_trend": -6.4
+        "atl_trend": 5.3,
+        "tsb_trend": -5.7
       },
       "wellness_60d": [
-        {
-          "date": "2026-10-04",
-          "rhr": null,
-          "hrv": null,
-          "hrv_sdnn": null,
-          "sleep_score": null,
-          "sleep_hrs": null,
-          "spo2": null,
-          "steps": null,
-          "vo2max": null,
-          "ctl": 32.1,
-          "atl": 29.9
-        },
         {
           "date": "2026-10-05",
           "rhr": null,
@@ -12436,6 +12490,19 @@
           "vo2max": null,
           "ctl": 13.2,
           "atl": 8.2
+        },
+        {
+          "date": "2026-12-05",
+          "rhr": null,
+          "hrv": null,
+          "hrv_sdnn": null,
+          "sleep_score": null,
+          "sleep_hrs": null,
+          "spo2": null,
+          "steps": null,
+          "vo2max": null,
+          "ctl": 12.9,
+          "atl": 7.1
         }
       ],
       "recent_activities": [
