@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T01:35:25",
+  "generated_at": "2026-12-07T05:58:34",
   "athletes": [
     {
       "id": "i445042",
@@ -41,9 +41,9 @@
       "max_hr": 177,
       "health": {
         "wellness_date": "2026-12-07",
-        "rhr": null,
-        "rhr_7d_avg": 40.2,
-        "rhr_delta": null,
+        "rhr": 45,
+        "rhr_7d_avg": 41.0,
+        "rhr_delta": 4.0,
         "hrv_today": null,
         "hrv_7d_avg": 80,
         "hrv_60d_baseline": 78.0,
@@ -58,7 +58,7 @@
         "vo2max": 47.0,
         "weight": null,
         "spo2": null,
-        "steps": 75
+        "steps": 2163
       },
       "fitness": {
         "ctl": 47.5,
@@ -851,13 +851,13 @@
         },
         {
           "date": "2026-12-07",
-          "rhr": null,
+          "rhr": 45,
           "hrv": null,
           "hrv_sdnn": null,
           "sleep_score": null,
           "sleep_hrs": null,
           "spo2": null,
-          "steps": 75,
+          "steps": 2163,
           "vo2max": null,
           "ctl": 47.5,
           "atl": 73.5
@@ -938,6 +938,10 @@
       "flags": [
         {
           "level": "amber",
+          "text": "RHR +4.0bpm above 7d avg"
+        },
+        {
+          "level": "amber",
           "text": "High fatigue (TSB -26.0)"
         }
       ]
@@ -985,7 +989,7 @@
         "vo2max": 44.0,
         "weight": null,
         "spo2": null,
-        "steps": 1130
+        "steps": 5579
       },
       "fitness": {
         "ctl": 48.5,
@@ -1784,7 +1788,7 @@
           "sleep_score": 83.0,
           "sleep_hrs": 9.2,
           "spo2": null,
-          "steps": 1130,
+          "steps": 5579,
           "vo2max": null,
           "ctl": 48.5,
           "atl": 66.1
@@ -3154,7 +3158,7 @@
         "vo2max": 54.0,
         "weight": null,
         "spo2": null,
-        "steps": 2096
+        "steps": 6205
       },
       "fitness": {
         "ctl": 5.1,
@@ -3953,7 +3957,7 @@
           "sleep_score": 34.0,
           "sleep_hrs": 3.5,
           "spo2": null,
-          "steps": 2096,
+          "steps": 6205,
           "vo2max": null,
           "ctl": 5.1,
           "atl": 0.7
@@ -4049,7 +4053,7 @@
         "vo2max": 59.0,
         "weight": null,
         "spo2": null,
-        "steps": 4482
+        "steps": 5611
       },
       "fitness": {
         "ctl": 49.9,
@@ -4848,7 +4852,7 @@
           "sleep_score": 85.0,
           "sleep_hrs": 8.0,
           "spo2": null,
-          "steps": 4482,
+          "steps": 5611,
           "vo2max": null,
           "ctl": 49.9,
           "atl": 47.8
@@ -7279,7 +7283,7 @@
         "vo2max": 57.0,
         "weight": null,
         "spo2": null,
-        "steps": 3153
+        "steps": 6221
       },
       "fitness": {
         "ctl": 42.9,
@@ -8078,7 +8082,7 @@
           "sleep_score": 69.0,
           "sleep_hrs": 8.0,
           "spo2": null,
-          "steps": 3153,
+          "steps": 6221,
           "vo2max": null,
           "ctl": 42.9,
           "atl": 54.0
@@ -8358,15 +8362,15 @@
         "vo2max": 55.0,
         "weight": null,
         "spo2": null,
-        "steps": 82
+        "steps": 27810
       },
       "fitness": {
-        "ctl": 42.9,
-        "atl": 59.6,
-        "tsb": -16.8,
-        "ctl_trend": 5.1,
-        "atl_trend": 21.5,
-        "tsb_trend": -16.4
+        "ctl": 43.2,
+        "atl": 61.6,
+        "tsb": -18.4,
+        "ctl_trend": 5.5,
+        "atl_trend": 23.5,
+        "tsb_trend": -18.0
       },
       "wellness_60d": [
         {
@@ -9157,10 +9161,10 @@
           "sleep_score": 64.0,
           "sleep_hrs": 7.2,
           "spo2": null,
-          "steps": 82,
-          "vo2max": null,
-          "ctl": 42.9,
-          "atl": 59.6
+          "steps": 27810,
+          "vo2max": 55.0,
+          "ctl": 43.2,
+          "atl": 61.6
         },
         {
           "date": "2026-12-08",
@@ -9172,11 +9176,25 @@
           "spo2": null,
           "steps": null,
           "vo2max": null,
-          "ctl": 42.5,
-          "atl": 55.2
+          "ctl": 42.8,
+          "atl": 56.9
         }
       ],
       "recent_activities": [
+        {
+          "date": "2026-12-07",
+          "name": "Melbourne - Long Run 28km",
+          "type": "Run",
+          "dist_km": 28.0,
+          "duration_s": 9849,
+          "pace": 5.53,
+          "avg_hr": 113,
+          "max_hr": 127,
+          "feel": 3,
+          "effort": null,
+          "ctl": 43.22719,
+          "atl": 61.631157
+        },
         {
           "date": "2026-12-06",
           "name": "Melbourne Multisport",
@@ -9204,20 +9222,6 @@
           "effort": null,
           "ctl": 40.52654,
           "atl": 49.237732
-        },
-        {
-          "date": "2026-12-04",
-          "name": "Melbourne - Cool Down 2km",
-          "type": "Run",
-          "dist_km": 2.0,
-          "duration_s": 747,
-          "pace": 6.13,
-          "avg_hr": 113,
-          "max_hr": 122,
-          "feel": 3,
-          "effort": null,
-          "ctl": 40.852463,
-          "atl": 52.652668
         }
       ],
       "upcoming": [
@@ -9347,7 +9351,7 @@
         "vo2max": 56.0,
         "weight": null,
         "spo2": null,
-        "steps": 7902
+        "steps": 10701
       },
       "fitness": {
         "ctl": 41.7,
@@ -10146,7 +10150,7 @@
           "sleep_score": null,
           "sleep_hrs": null,
           "spo2": null,
-          "steps": 7902,
+          "steps": 10701,
           "vo2max": 56.0,
           "ctl": 41.7,
           "atl": 49.5
