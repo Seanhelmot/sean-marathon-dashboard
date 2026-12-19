@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T03:43:31",
+  "generated_at": "2026-12-19T22:38:57",
   "athletes": [
     {
       "id": "i445042",
@@ -42,13 +42,13 @@
       "health": {
         "wellness_date": "2026-12-19",
         "rhr": 39,
-        "rhr_7d_avg": 39.7,
-        "rhr_delta": -0.7,
+        "rhr_7d_avg": 39.6,
+        "rhr_delta": -0.6,
         "hrv_today": 70.0,
         "hrv_7d_avg": 75,
         "hrv_60d_baseline": 77.0,
-        "hrv_60d_sd": 10.6,
-        "hrv_60d_n": 46,
+        "hrv_60d_sd": 10.5,
+        "hrv_60d_n": 47,
         "hrv_trend": -5.3,
         "hrv_sdnn_today": null,
         "hrv_sdnn_7d_avg": null,
@@ -56,9 +56,9 @@
         "sleep_score": 81.0,
         "sleep_hrs": 9.2,
         "vo2max": 48.0,
-        "weight": null,
+        "weight": 91.7,
         "spo2": null,
-        "steps": 2650
+        "steps": 9963
       },
       "fitness": {
         "ctl": 51.4,
@@ -857,23 +857,23 @@
           "sleep_score": 81.0,
           "sleep_hrs": 9.2,
           "spo2": null,
-          "steps": 2650,
+          "steps": 9963,
           "vo2max": 48.0,
           "ctl": 51.4,
           "atl": 66.7
         },
         {
           "date": "2026-12-20",
-          "rhr": null,
-          "hrv": null,
+          "rhr": 39,
+          "hrv": 75.0,
           "hrv_sdnn": null,
-          "sleep_score": null,
-          "sleep_hrs": null,
+          "sleep_score": 95.0,
+          "sleep_hrs": 7.8,
           "spo2": null,
-          "steps": null,
+          "steps": 472,
           "vo2max": null,
-          "ctl": 51.0,
-          "atl": 62.0
+          "ctl": 55.4,
+          "atl": 87.1
         }
       ],
       "recent_activities": [],
@@ -889,8 +889,8 @@
         {
           "id": 158987251,
           "date": "2026-12-20",
-          "name": "Sun - Easy recovery spin",
-          "description": "Flush the legs after Saturday's 3h ride. Flat, no surges. Go only if Saturday left hip and neck 1/10 or less; if 2/10, rest. Deficit day.\n\nEasy spin\n- 75m 110-140w",
+          "name": "Sun - SKCC / Cadel's Training Ride #2 (Luna Park 7:00, ~126km)",
+          "description": "Long Z2 group ride. Ride from home about 6:15, start 7:00 Luna Park St Kilda. About 140km with the ride there and back, longest ride so far. Pace by power: Z2 140-188w, hills seated cap 200-220w, no surges, let the bunch go. Eat every 20m, drink every 15m (Edge alerts). 50-60g carbs/h. Stop rule: hip above 1/10 = finish easy. No deficit. Do not add Arthurs Seat.\nWarm up\n- 15m 120-150w\nSteady\n- 4h45m 140-188w\nCool down\n- 15m 110-135w",
           "type": "Ride",
           "distance_m": 0.0
         },
@@ -913,8 +913,8 @@
         {
           "id": 158987627,
           "date": "2026-12-23",
-          "name": "Wed - Yarra Boulevard 3x10m steady",
-          "description": "Peaks-specific. One variable up: 3 reps (was 2). Use the zones from the 16 Dec FTP test; the watts below are placeholders until then.\nGate: hip and neck 1/10 or less. Seated, 80-90rpm, HR under 150.\n\nWarm up\n- 15m 120-150w\n\nMain set\n3x\n- 10m 190-205w\n- 5m 110-130w\n\nCool down\n- 10m 110-135w",
+          "name": "Wed - Yarra Boulevard 3x10m sweet spot (block average)",
+          "description": "The one quality session of the week. Working FTP 250w. Target the block AVERAGE (lap button at the start of each block), 220-235w. Cap any spike at 280w. Seated, 80-90rpm, HR under 150. Time-based blocks, ride the rollers by feel and let the average come to the target. Gate: hip 1/10 or less.\nWarm up\n- 15m 120-150w\nMain set\n3x\n- 10m 220-235w\n- 5m 110-130w\nCool down\n- 10m 110-135w",
           "type": "Ride",
           "distance_m": 0.0
         },
@@ -935,7 +935,12 @@
           "distance_m": 0.0
         }
       ],
-      "flags": []
+      "flags": [
+        {
+          "level": "amber",
+          "text": "HRV dropping -5.3ms (3d trend)"
+        }
+      ]
     },
     {
       "id": "i620475",
@@ -964,14 +969,14 @@
       "health": {
         "wellness_date": "2026-12-19",
         "rhr": 68,
-        "rhr_7d_avg": 65.7,
-        "rhr_delta": 2.3,
-        "hrv_today": 23.0,
+        "rhr_7d_avg": 66.1,
+        "rhr_delta": 1.9,
+        "hrv_today": 25.0,
         "hrv_7d_avg": 34,
-        "hrv_60d_baseline": 27.7,
+        "hrv_60d_baseline": 27.8,
         "hrv_60d_sd": 7.3,
-        "hrv_60d_n": 60,
-        "hrv_trend": 2.0,
+        "hrv_60d_n": 61,
+        "hrv_trend": -4.7,
         "hrv_sdnn_today": null,
         "hrv_sdnn_7d_avg": null,
         "hrv_sdnn_baseline": null,
@@ -979,8 +984,8 @@
         "sleep_hrs": 6.7,
         "vo2max": 45.0,
         "weight": null,
-        "spo2": null,
-        "steps": 4052
+        "spo2": 97.0,
+        "steps": 7263
       },
       "fitness": {
         "ctl": 48.8,
@@ -1774,25 +1779,25 @@
         {
           "date": "2026-12-19",
           "rhr": 68,
-          "hrv": 23.0,
+          "hrv": 25.0,
           "hrv_sdnn": null,
           "sleep_score": 50.0,
           "sleep_hrs": 6.7,
-          "spo2": null,
-          "steps": 4052,
+          "spo2": 97.0,
+          "steps": 7263,
           "vo2max": null,
           "ctl": 48.8,
           "atl": 55.6
         },
         {
           "date": "2026-12-20",
-          "rhr": null,
-          "hrv": null,
+          "rhr": 69,
+          "hrv": 33.0,
           "hrv_sdnn": null,
-          "sleep_score": null,
-          "sleep_hrs": null,
+          "sleep_score": 51.0,
+          "sleep_hrs": 6.8,
           "spo2": null,
-          "steps": null,
+          "steps": 44,
           "vo2max": null,
           "ctl": 49.9,
           "atl": 60.7
@@ -1994,7 +1999,16 @@
           "distance_m": 0.0
         }
       ],
-      "flags": []
+      "flags": [
+        {
+          "level": "amber",
+          "text": "HRV dropping -4.7ms (3d trend)"
+        },
+        {
+          "level": "amber",
+          "text": "Poor sleep \u00d72 nights"
+        }
+      ]
     },
     {
       "id": "i620570",
@@ -2015,15 +2029,15 @@
       "max_hr": 188,
       "health": {
         "wellness_date": "2026-12-19",
-        "rhr": 52,
-        "rhr_7d_avg": 49.3,
-        "rhr_delta": 2.7,
+        "rhr": 49,
+        "rhr_7d_avg": 49.0,
+        "rhr_delta": 0.0,
         "hrv_today": 44.0,
         "hrv_7d_avg": 61,
         "hrv_60d_baseline": 65.9,
-        "hrv_60d_sd": 10.2,
-        "hrv_60d_n": 61,
-        "hrv_trend": -1.3,
+        "hrv_60d_sd": 10.1,
+        "hrv_60d_n": 62,
+        "hrv_trend": -10.0,
         "hrv_sdnn_today": null,
         "hrv_sdnn_7d_avg": null,
         "hrv_sdnn_baseline": null,
@@ -2032,7 +2046,7 @@
         "vo2max": 53.0,
         "weight": null,
         "spo2": null,
-        "steps": 10540
+        "steps": 14053
       },
       "fitness": {
         "ctl": 33.0,
@@ -2825,26 +2839,26 @@
         },
         {
           "date": "2026-12-19",
-          "rhr": 52,
+          "rhr": 49,
           "hrv": 44.0,
           "hrv_sdnn": null,
           "sleep_score": 67.0,
           "sleep_hrs": 7.3,
           "spo2": null,
-          "steps": 10540,
+          "steps": 14053,
           "vo2max": 53.0,
           "ctl": 33.0,
           "atl": 46.7
         },
         {
           "date": "2026-12-20",
-          "rhr": null,
-          "hrv": null,
+          "rhr": 50,
+          "hrv": 64.0,
           "hrv_sdnn": null,
-          "sleep_score": null,
-          "sleep_hrs": null,
+          "sleep_score": 89.0,
+          "sleep_hrs": 8.4,
           "spo2": null,
-          "steps": null,
+          "steps": 11853,
           "vo2max": null,
           "ctl": 34.6,
           "atl": 54.0
@@ -3042,7 +3056,12 @@
           "distance_m": 960.0
         }
       ],
-      "flags": []
+      "flags": [
+        {
+          "level": "amber",
+          "text": "HRV dropping -10.0ms (3d trend)"
+        }
+      ]
     },
     {
       "id": "i619779",
@@ -3071,14 +3090,14 @@
       "health": {
         "wellness_date": "2026-12-19",
         "rhr": 43,
-        "rhr_7d_avg": 43.7,
-        "rhr_delta": -0.7,
+        "rhr_7d_avg": 43.6,
+        "rhr_delta": -0.6,
         "hrv_today": 35.0,
         "hrv_7d_avg": 35,
         "hrv_60d_baseline": 33.4,
         "hrv_60d_sd": 7.2,
-        "hrv_60d_n": 59,
-        "hrv_trend": -5.3,
+        "hrv_60d_n": 60,
+        "hrv_trend": -4.0,
         "hrv_sdnn_today": null,
         "hrv_sdnn_7d_avg": null,
         "hrv_sdnn_baseline": null,
@@ -3087,7 +3106,7 @@
         "vo2max": 54.0,
         "weight": null,
         "spo2": null,
-        "steps": 4932
+        "steps": 11260
       },
       "fitness": {
         "ctl": 3.5,
@@ -3886,20 +3905,20 @@
           "sleep_score": 54.0,
           "sleep_hrs": 4.7,
           "spo2": null,
-          "steps": 4932,
+          "steps": 11260,
           "vo2max": null,
           "ctl": 3.5,
           "atl": 0.0
         },
         {
           "date": "2026-12-20",
-          "rhr": null,
-          "hrv": null,
+          "rhr": 43,
+          "hrv": 33.0,
           "hrv_sdnn": null,
-          "sleep_score": null,
-          "sleep_hrs": null,
+          "sleep_score": 61.0,
+          "sleep_hrs": 7.3,
           "spo2": null,
-          "steps": null,
+          "steps": 61,
           "vo2max": null,
           "ctl": 3.4,
           "atl": 0.0
@@ -3910,7 +3929,11 @@
       "flags": [
         {
           "level": "amber",
-          "text": "HRV dropping -5.3ms (3d trend)"
+          "text": "HRV dropping -4.0ms (3d trend)"
+        },
+        {
+          "level": "amber",
+          "text": "Poor sleep \u00d72 nights"
         }
       ]
     },
@@ -3947,14 +3970,14 @@
       "health": {
         "wellness_date": "2026-12-19",
         "rhr": 38,
-        "rhr_7d_avg": 37.3,
-        "rhr_delta": 0.7,
+        "rhr_7d_avg": 37.4,
+        "rhr_delta": 0.6,
         "hrv_today": 67.0,
-        "hrv_7d_avg": 72,
-        "hrv_60d_baseline": 71.1,
-        "hrv_60d_sd": 5.5,
-        "hrv_60d_n": 61,
-        "hrv_trend": -1.3,
+        "hrv_7d_avg": 70,
+        "hrv_60d_baseline": 70.8,
+        "hrv_60d_sd": 5.7,
+        "hrv_60d_n": 62,
+        "hrv_trend": -7.7,
         "hrv_sdnn_today": null,
         "hrv_sdnn_7d_avg": null,
         "hrv_sdnn_baseline": null,
@@ -3963,7 +3986,7 @@
         "vo2max": 60.0,
         "weight": null,
         "spo2": null,
-        "steps": 12197
+        "steps": 17189
       },
       "fitness": {
         "ctl": 50.3,
@@ -4762,20 +4785,20 @@
           "sleep_score": 82.0,
           "sleep_hrs": 9.5,
           "spo2": null,
-          "steps": 12197,
+          "steps": 17189,
           "vo2max": 60.0,
           "ctl": 50.3,
           "atl": 51.0
         },
         {
           "date": "2026-12-20",
-          "rhr": null,
-          "hrv": null,
+          "rhr": 38,
+          "hrv": 57.0,
           "hrv_sdnn": null,
-          "sleep_score": null,
-          "sleep_hrs": null,
+          "sleep_score": 88.0,
+          "sleep_hrs": 7.9,
           "spo2": null,
-          "steps": null,
+          "steps": 347,
           "vo2max": null,
           "ctl": 51.5,
           "atl": 57.6
@@ -4997,7 +5020,12 @@
           "distance_m": 9000.0
         }
       ],
-      "flags": []
+      "flags": [
+        {
+          "level": "red",
+          "text": "HRV dropping -7.7ms (3d trend)"
+        }
+      ]
     },
     {
       "id": "i622562",
@@ -5010,53 +5038,53 @@
           "name": "Lakeside 10K",
           "date": "2026-07-26",
           "days_away": -146,
-          "predicted_time": "45:15"
+          "predicted_time": "45:29"
         },
         {
           "name": "Melbourne Marathon",
           "date": "2026-10-11",
           "days_away": -69,
-          "predicted_time": "3:28:11"
+          "predicted_time": "3:29:16"
         }
       ],
       "race_predictions": {
-        "5k": "21:42",
-        "10k": "45:15",
-        "half": "1:39:51",
-        "marathon": "3:28:11"
+        "5k": "21:48",
+        "10k": "45:29",
+        "half": "1:40:22",
+        "marathon": "3:29:16"
       },
-      "race_predictions_method": "threshold pace + VO2max, adjusted for freshness",
+      "race_predictions_method": "threshold pace + VO2max",
       "training_philosophy": "",
       "typical_week": {},
       "max_hr": 183,
       "health": {
         "wellness_date": "2026-12-19",
-        "rhr": null,
-        "rhr_7d_avg": 48.0,
-        "rhr_delta": null,
+        "rhr": 59,
+        "rhr_7d_avg": 49.8,
+        "rhr_delta": 9.2,
         "hrv_today": null,
         "hrv_7d_avg": null,
         "hrv_60d_baseline": null,
         "hrv_60d_sd": null,
         "hrv_60d_n": 0,
-        "hrv_trend": -0.7,
-        "hrv_sdnn_today": null,
-        "hrv_sdnn_7d_avg": 58.8,
-        "hrv_sdnn_baseline": 61.0,
+        "hrv_trend": -14.3,
+        "hrv_sdnn_today": 41.0,
+        "hrv_sdnn_7d_avg": 55.8,
+        "hrv_sdnn_baseline": 60.6,
         "sleep_score": null,
         "sleep_hrs": null,
-        "vo2max": 57.0,
+        "vo2max": 56.7,
         "weight": null,
-        "spo2": null,
-        "steps": null
+        "spo2": 98.2,
+        "steps": 28373
       },
       "fitness": {
-        "ctl": 25.4,
-        "atl": 11.9,
-        "tsb": 13.6,
-        "ctl_trend": -1.9,
-        "atl_trend": 1.0,
-        "tsb_trend": -2.8
+        "ctl": 27.9,
+        "atl": 25.8,
+        "tsb": 2.0,
+        "ctl_trend": 0.6,
+        "atl_trend": 14.9,
+        "tsb_trend": -14.4
       },
       "wellness_60d": [
         {
@@ -5841,16 +5869,16 @@
         },
         {
           "date": "2026-12-19",
-          "rhr": null,
+          "rhr": 59,
           "hrv": null,
-          "hrv_sdnn": null,
+          "hrv_sdnn": 41.0,
           "sleep_score": null,
           "sleep_hrs": null,
-          "spo2": null,
-          "steps": null,
-          "vo2max": null,
-          "ctl": 25.4,
-          "atl": 11.9
+          "spo2": 98.2,
+          "steps": 28373,
+          "vo2max": 56.7,
+          "ctl": 27.9,
+          "atl": 25.8
         },
         {
           "date": "2026-12-20",
@@ -5862,11 +5890,25 @@
           "spo2": null,
           "steps": null,
           "vo2max": null,
-          "ctl": 26.8,
-          "atl": 21.6
+          "ctl": 29.2,
+          "atl": 33.7
         }
       ],
       "recent_activities": [
+        {
+          "date": "2026-12-19",
+          "name": "Run",
+          "type": "Run",
+          "dist_km": 20.1,
+          "duration_s": 7594,
+          "pace": 6.07,
+          "avg_hr": 136,
+          "max_hr": 159,
+          "feel": null,
+          "effort": null,
+          "ctl": 27.885359,
+          "atl": 25.840946
+        },
         {
           "date": "2026-12-17",
           "name": "Run",
@@ -5962,7 +6004,16 @@
           "distance_m": 10000.0
         }
       ],
-      "flags": []
+      "flags": [
+        {
+          "level": "red",
+          "text": "RHR +9.2bpm above 7d avg"
+        },
+        {
+          "level": "red",
+          "text": "HRV dropping -14.3ms (3d trend)"
+        }
+      ]
     },
     {
       "id": "i622855",
@@ -7059,14 +7110,14 @@
       "health": {
         "wellness_date": "2026-12-19",
         "rhr": 37,
-        "rhr_7d_avg": 36.8,
-        "rhr_delta": 0.2,
+        "rhr_7d_avg": 36.7,
+        "rhr_delta": 0.3,
         "hrv_today": 50.0,
-        "hrv_7d_avg": 62,
-        "hrv_60d_baseline": 59.8,
-        "hrv_60d_sd": 7.0,
-        "hrv_60d_n": 61,
-        "hrv_trend": 7.0,
+        "hrv_7d_avg": 64,
+        "hrv_60d_baseline": 60.0,
+        "hrv_60d_sd": 7.2,
+        "hrv_60d_n": 62,
+        "hrv_trend": 3.3,
         "hrv_sdnn_today": null,
         "hrv_sdnn_7d_avg": null,
         "hrv_sdnn_baseline": null,
@@ -7075,7 +7126,7 @@
         "vo2max": 56.0,
         "weight": null,
         "spo2": null,
-        "steps": 10865
+        "steps": 16437
       },
       "fitness": {
         "ctl": 44.6,
@@ -7874,26 +7925,40 @@
           "sleep_score": 84.0,
           "sleep_hrs": 7.6,
           "spo2": null,
-          "steps": 10865,
+          "steps": 16437,
           "vo2max": 56.0,
           "ctl": 44.6,
           "atl": 49.1
         },
         {
           "date": "2026-12-20",
-          "rhr": null,
-          "hrv": null,
+          "rhr": 36,
+          "hrv": 75.0,
           "hrv_sdnn": null,
-          "sleep_score": null,
-          "sleep_hrs": null,
+          "sleep_score": 76.0,
+          "sleep_hrs": 6.8,
           "spo2": null,
-          "steps": null,
-          "vo2max": null,
-          "ctl": 46.2,
-          "atl": 57.4
+          "steps": 30957,
+          "vo2max": 57.0,
+          "ctl": 46.9,
+          "atl": 61.2
         }
       ],
       "recent_activities": [
+        {
+          "date": "2026-12-20",
+          "name": "Torquay - LR \u2014 26km",
+          "type": "Run",
+          "dist_km": 26.0,
+          "duration_s": 9767,
+          "pace": 6.16,
+          "avg_hr": 118,
+          "max_hr": 128,
+          "feel": 3,
+          "effort": null,
+          "ctl": 46.85131,
+          "atl": 61.23371
+        },
         {
           "date": "2026-12-19",
           "name": "Torquay - Easy (~6km)",
@@ -8005,20 +8070,6 @@
           "effort": null,
           "ctl": 46.0534,
           "atl": 62.107513
-        },
-        {
-          "date": "2026-12-12",
-          "name": "Melbourne - LR \u2014 22km",
-          "type": "Run",
-          "dist_km": 22.0,
-          "duration_s": 8181,
-          "pace": 6.11,
-          "avg_hr": 114,
-          "max_hr": 121,
-          "feel": 3,
-          "effort": null,
-          "ctl": 46.705257,
-          "atl": 68.72732
         }
       ],
       "upcoming": [
@@ -8138,8 +8189,8 @@
       "health": {
         "wellness_date": "2026-12-19",
         "rhr": 43,
-        "rhr_7d_avg": 44.0,
-        "rhr_delta": -1.0,
+        "rhr_7d_avg": 44.3,
+        "rhr_delta": -1.3,
         "hrv_today": null,
         "hrv_7d_avg": null,
         "hrv_60d_baseline": null,
@@ -8154,7 +8205,7 @@
         "vo2max": 55.0,
         "weight": null,
         "spo2": null,
-        "steps": 5808
+        "steps": 9258
       },
       "fitness": {
         "ctl": 44.4,
@@ -8953,20 +9004,20 @@
           "sleep_score": 85.0,
           "sleep_hrs": 9.6,
           "spo2": null,
-          "steps": 5808,
+          "steps": 9258,
           "vo2max": null,
           "ctl": 44.4,
           "atl": 51.8
         },
         {
           "date": "2026-12-20",
-          "rhr": null,
+          "rhr": 46,
           "hrv": null,
           "hrv_sdnn": null,
-          "sleep_score": null,
-          "sleep_hrs": null,
+          "sleep_score": 80.0,
+          "sleep_hrs": 7.2,
           "spo2": null,
-          "steps": null,
+          "steps": 336,
           "vo2max": null,
           "ctl": 45.7,
           "atl": 58.1
@@ -9221,8 +9272,8 @@
       "health": {
         "wellness_date": "2026-12-19",
         "rhr": 50,
-        "rhr_7d_avg": 47.3,
-        "rhr_delta": 2.7,
+        "rhr_7d_avg": 47.6,
+        "rhr_delta": 2.4,
         "hrv_today": null,
         "hrv_7d_avg": null,
         "hrv_60d_baseline": null,
@@ -9237,7 +9288,7 @@
         "vo2max": 56.0,
         "weight": null,
         "spo2": null,
-        "steps": 40451
+        "steps": 43688
       },
       "fitness": {
         "ctl": 49.5,
@@ -10036,20 +10087,20 @@
           "sleep_score": null,
           "sleep_hrs": null,
           "spo2": null,
-          "steps": 40451,
+          "steps": 43688,
           "vo2max": 56.0,
           "ctl": 49.5,
           "atl": 78.0
         },
         {
           "date": "2026-12-20",
-          "rhr": null,
+          "rhr": 49,
           "hrv": null,
           "hrv_sdnn": null,
           "sleep_score": null,
           "sleep_hrs": null,
           "spo2": null,
-          "steps": null,
+          "steps": 264,
           "vo2max": null,
           "ctl": 48.3,
           "atl": 67.6
